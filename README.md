@@ -1,3 +1,14 @@
+
+```shell
+cd web-app
+git checkout v1.7.6
+yarn install
+yarn build
+cd ../
+make console
+./console server
+
+```
 # MinIO Console
 
 ![build](https://github.com/minio/console/workflows/Go/badge.svg) ![license](https://img.shields.io/badge/license-AGPL%20V3-blue)
